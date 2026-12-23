@@ -14,6 +14,7 @@ Haftalık toplantılar için Android uygulaması (Capacitor, saf JS):
 ```
 npm install
 npm run test:smoke     # Playwright ile ekranlar, PDF, hatırlatmalar ve yedek
+# Tarayıcı yoksa: npx playwright install chromium   (ya da CHROMIUM_PATH=/yol/chromium npm run test:smoke)
 ```
 
 Tarayıcıda denemek için `www/` klasörünü bir statik sunucuyla açmak yeterli (bildirimler yalnız Android'de çalışır).

@@ -16,7 +16,7 @@ const SCREENS = [['meetings'], ['meetingSetup'], ['meetingEdit', '[meetingNew().
 (async () => {
   await new Promise(c => server.listen(0, c));
   const url = `http://localhost:${server.address().port}/`;
-  const browser = await chromium.launch();
+  const browser = await chromium.launch({ executablePath: process.env.CHROMIUM_PATH || undefined });   // set CHROMIUM_PATH to use an existing Chromium
   const ctx = await browser.newContext({ viewport: { width: 390, height: 800 }, serviceWorkers: 'block' });
   await ctx.route(u => u.hostname !== 'localhost', r => r.abort());
   const page = await ctx.newPage();
