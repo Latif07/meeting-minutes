@@ -14,9 +14,23 @@ Haftalık toplantılar için Android uygulaması (Capacitor, saf JS):
 ```
 npm install
 npm run test:smoke     # Playwright ile ekranlar, PDF, hatırlatmalar ve yedek
-npx cap add android    # ilk kurulumda Android projesini oluşturur
-npx cap sync android
 ```
 
 Tarayıcıda denemek için `www/` klasörünü bir statik sunucuyla açmak yeterli (bildirimler yalnız Android'de çalışır).
+
+## Android
+
+`android/` klasörü (Capacitor 8) repoda durur. `www/` değiştikten sonra:
+
+```
+npx cap sync android          # web dosyalarını Android projesine kopyalar
+npx cap open android          # Android Studio'da açar
+cd android && ./gradlew assembleDebug    # APK: android/app/build/outputs/apk/debug/
+```
+
+Derlemek için JDK 21 ve Android SDK (API 36) gerekir; `ANDROID_HOME` ayarlı olmalı.
+Uygulama kimliği `com.latif07.meetingminutes`; yayınlamadan önce gerekirse `capacitor.config.json` ve
+`android/app/build.gradle` içinde değiştir. Simgeler, açılış ekranı ve bildirim simgesi
+(`ic_stat_meeting`) `android/app/src/main/res/` altındadır.
+
 Proje kuralları için `CLAUDE.md`'ye bak.

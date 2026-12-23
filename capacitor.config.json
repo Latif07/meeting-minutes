@@ -2,6 +2,13 @@
   "appId": "com.latif07.meetingminutes",
   "appName": "Toplantı Defteri",
   "webDir": "www",
-  "android": { "allowMixedContent": false },
-  "plugins": { "LocalNotifications": { "iconColor": "#0B8560" } }
+  "android": {
+    "allowMixedContent": false
+  },
+  "plugins": {
+    "LocalNotifications": {
+      "iconColor": "#0B8560",
+      "smallIcon": "ic_stat_meeting"
+    }
+  }
 }
