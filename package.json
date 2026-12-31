@@ -1,0 +1,19 @@
+{
+  "name": "meeting-minutes",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Weekly meeting minutes: attendance, agenda, decisions with deadlines, history and PDF report",
+  "dependencies": {
+    "@capacitor/android": "8.6.2",
+    "@capacitor/app": "8.1.2",
+    "@capacitor/cli": "8.6.2",
+    "@capacitor/core": "8.6.2",
+    "@capacitor/local-notifications": "8.3.1"
+  },
+  "scripts": {
+    "test:smoke": "node tools/test/smoke.js"
+  },
+  "devDependencies": {
+    "playwright": "^1.50.0"
+  }
+}
